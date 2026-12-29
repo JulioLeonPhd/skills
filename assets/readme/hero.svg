@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336" role="img" aria-labelledby="title desc">
+  <title id="title">Agent skills · Julio León</title>
+  <desc id="desc">Field notes on working with AI coding agents. Three index cards represent session history, a status checklist and a MATLAB signal plot.</desc>
+  <rect width="1200" height="336" rx="24" fill="#102f34"/>
+  <g fill="#fff4d9">
+    <text x="70" y="79" font-family="Menlo,monospace" font-size="23" letter-spacing="4" fill="#99debf">FIELD NOTES  /  JULIO LEÓN</text>
+    <text x="62" y="202" font-family="Georgia,serif" font-size="118" letter-spacing="-5">Agent <tspan font-style="italic">skills</tspan></text>
+    <text x="70" y="268" font-family="Georgia,serif" font-size="34">Working with AI coding agents</text>
+  </g>
+  <g stroke="#102f34" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(687 99) rotate(-14 100 94)">
+      <rect width="208" height="188" rx="14" fill="#ff966e"/>
+      <path d="M24 49a22 22 0 1 1 5 19M23 35v16h16M46 37v14l10 6M25 105h130M25 129h92M25 153h110" fill="none"/>
+    </g>
+    <g transform="translate(796 44) rotate(-3 100 94)">
+      <rect width="210" height="202" rx="14" fill="#99debf"/>
+      <path d="M24 38l9 9 17-21M65 38h117M24 80l9 9 17-21M65 80h117M25 114h21v21H25zM65 124h83" fill="none"/>
+    </g>
+    <g transform="translate(905 101) rotate(10 108 95)">
+      <rect width="218" height="190" rx="14" fill="#fff4d9"/>
+      <text x="23" y="43" font-family="Menlo,monospace" font-size="24" fill="#102f34" stroke="none">SKILL.md</text>
+      <path d="M25 66v96h170M25 115h170" fill="none" stroke-width="2"/>
+      <path d="M25 115C45 -23 65 216 85 115S125 177 145 115S175 146 195 115" fill="none" stroke="#c54c29" stroke-width="6"/>
+    </g>
+  </g>
+</svg>
