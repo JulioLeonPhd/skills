@@ -2,6 +2,14 @@
 
 Invoke with `/skill:session-recall <question>` or ask the question in ordinary language.
 
+## Profile scope
+
+`archive` and `session://` read only the session store of the OMP profile the current session runs under. Profiles isolate auth, sessions, settings and caches, and are selected at launch with `omp --profile <name>`. Sessions recorded by another profile are invisible: `archive.projects`, `archive.sessions` and `archive.search` do not list them, and `session://<id>` returns `Session not found`.
+
+To see which store is active, check `OMP_PROFILE` when set and the path in `PI_SESSION_FILE` or `PI_CODING_AGENT_DIR`. Named profiles store sessions under `~/.omp/profiles/<name>/agent/`; the default profile stores them under `~/.omp/agent/`. A session started with `--session-dir` uses that directory instead.
+
+If earlier work seems missing, confirm the active profile matches where the work ran. Recall another profile's history by running the search in a session under that profile; do not read another profile's store directly.
+
 ## Find sessions
 
 The main agent reads `help://eval/archive` before using `archive` in Eval. Never parse session JSONL files directly.
