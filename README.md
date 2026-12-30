@@ -13,6 +13,9 @@ When I catch myself giving an agent the same instructions twice, I turn them int
 **“Can you show me how this algorithm works on a signal I can plot?”**  
 [Write MATLAB walkthrough](skills/write-matlab-walkthrough/SKILL.md) builds a runnable Live Script that shows how to call the algorithm and interpret the results. It requires MATLAB R2025a or later and the `matlab-create-live-script` skill.
 
+**“What would this look like as a watercolor?”**  
+[Imagegen](skills/imagegen/SKILL.md) turns my description into an image preview with Codex in OMP 19.9 or later.
+
 ## Try a skill
 
 Open any `SKILL.md` above to read or adapt the instructions. If your agent discovers skills in `~/.agents/skills`, run this from the repository root to link the whole collection:
