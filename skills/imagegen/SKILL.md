@@ -28,6 +28,7 @@ Fill in only the visual choices that make the image work:
 - Describe the resulting frame directly. Include only requested wording, exactly as supplied. Keep the concept intact.
 
 ## Pick the branch
+
 Branches combine: read every reference that applies before the call (for example, a project-asset cutout), and follow all of them.
 
 - **Text only:** no input image was supplied. Use generation (`media.image.gen`). Generation is for text-only briefs; never describe a supplied image into a prompt and regenerate it as a substitute for editing that image.

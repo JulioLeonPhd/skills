@@ -1,0 +1,8 @@
+{
+  // Skills and agent instructions intentionally use long lines, inline HTML, and H1-free files.
+  "config": {
+    "MD013": false,
+    "MD033": false,
+    "MD041": false
+  }
+}

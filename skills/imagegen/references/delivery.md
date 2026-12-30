@@ -1,4 +1,5 @@
 # Deliver a durable file
+
 - Use only when the user asks for a kept file, exact size/encoding, or accepts a preview for keeping. Preview alone: stage outside the project, show it once, and do not promote it silently.
 - Stage all media outside the project with `outputPath` omitted; never generate directly to the destination.
 - Write the final file only to the destination the user named or clearly implied; if ambiguous, state the path you will use instead of guessing silently.
