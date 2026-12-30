@@ -14,7 +14,7 @@ When I catch myself giving an agent the same instructions twice, I turn them int
 [Write MATLAB walkthrough](skills/write-matlab-walkthrough/SKILL.md) builds a runnable Live Script that shows how to call the algorithm and interpret the results. It requires MATLAB R2025a or later and the `matlab-create-live-script` skill.
 
 **“What would this look like as a watercolor?”**  
-[Imagegen](skills/imagegen/SKILL.md) turns my description into an image preview with Codex in OMP 19.9 or later.
+[Imagegen](skills/imagegen/SKILL.md) generates a preview from a description or edits a supplied image — Codex by default in OMP 19.9 or later, or the provider you name.
 
 ## Try a skill
 
