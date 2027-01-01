@@ -2,6 +2,7 @@
 name: session-recall
 description: Retrieve past OMP coding sessions when asked about earlier decisions or attempts, to reconstruct work across sessions, or to gather evidence for a multi-session retrospective.
 argument-hint: "[question, topic, session, or time range]"
+license: MIT
 ---
 
 # Session recall

@@ -1,12 +1,13 @@
 ---
 name: sitrep
-description: Summarize current project or workstream status, what is next, or where we are; report meaningful multi-step work checkpoints.
+description: Situation Report. Summarize current project or workstream status, what is next, or where we are; report meaningful multi-step work checkpoints.
 argument-hint: "[short|full]"
+license: MIT
 ---
 
-# Sitrep
+# Sitrep - Situation Report
 
-Respond to `/sitrep [short|full]` with a read-only status report. Default to `short`; use `full` only when requested. The user or orchestrating model may invoke this skill. A report describes work and authority; it does not authorize action.
+Respond to `/sitrep [short|full]` with a read-only situation report. Default to `short`; use `full` only when requested. The user or orchestrating model may invoke this skill. A report describes work and authority; it does not authorize action.
 
 `/sitrep` names the workflow; explicit invocation follows the host: OMP `/skill:sitrep [short|full]`, Codex `$sitrep [short|full]` or its `/skills` picker. Natural-language status requests can invoke it implicitly. Use the active host's invocation syntax in user-facing hints.
 
