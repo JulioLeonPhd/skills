@@ -16,6 +16,9 @@ When I catch myself giving an agent the same instructions twice, I turn them int
 **“What would this look like as a watercolor?”**  
 [Imagegen](skills/imagegen/SKILL.md) generates a preview from a description or edits a supplied image — Codex by default in OMP 19.9 or later, or the provider you name.
 
+**“Can you OCR, compress, or convert this PDF?”**  
+[Stirling PDF](skills/stirling-pdf/SKILL.md) calls a self-hosted Stirling PDF server to compress, OCR, convert, merge, split, rotate, watermark, or password-protect PDFs through its REST API. It reads the server URL and API key from local config files outside the repository.
+
 ## Try a skill
 
 Open any `SKILL.md` above to read or adapt the instructions. If your agent discovers skills in `~/.agents/skills`, run this from the repository root to link the whole collection:
